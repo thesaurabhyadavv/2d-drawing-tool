@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Drawing Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>2D Drawing Tool</h1>
+    <p>Draw, select, move and export shapes</p>
+  </div>
+  <div class="actions">
+    <button class="tool active" data-tool="select">Select</button>
+    <button class="tool" data-tool="line">Line</button>
+    <button class="tool" data-tool="rectangle">Rectangle</button>
+    <button class="tool" data-tool="circle">Circle</button>
+    <button id="deleteBtn" class="danger">Delete</button>
+    <button id="undoBtn">Undo</button>
+    <button id="redoBtn">Redo</button>
+    <button id="exportBtn" class="primary">Export JSON</button>
+    <button id="pngBtn" class="primary">Export PNG</button>
+  </div>
+</header>
+<main class="workspace">
+  <aside class="sidebar">
+    <h2>Tools</h2>
+    <div class="tool-info"><strong>Current Tool</strong><span id="currentTool">Select</span></div>
+    <div class="instructions">
+      <h3>How to use</h3>
+      <p>• Select a drawing tool.</p>
+      <p>• Click and drag on canvas.</p>
+      <p>• Select shapes to move them.</p>
+      <p>• Press Delete to remove.</p>
+      <p>• Ctrl+Z / Ctrl+Y for Undo/Redo.</p>
+      <p>• Export JSON or PNG.</p>
+    </div>
+    <div class="status"><strong>Status</strong><span id="statusText">Ready</span></div>
+  </aside>
+  <section class="canvas-container">
+    <canvas id="drawingCanvas"></canvas>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
